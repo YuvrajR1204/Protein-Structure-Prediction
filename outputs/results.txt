@@ -1,0 +1,7 @@
+Protein CNN Classifier Results
+========================================
+Best val accuracy : 66.7%
+Final test accuracy: 66.7%
+Epochs: 60 | LR: 0.001 | Map size: 128
+Train proteins: ['1BIF', '1CKM', '1DZN', '1E5M', '1GSU', '1U9A', '1WKD', '4SLI']
+Test  proteins: ['1AY7', '1A3S', '1DIN']
